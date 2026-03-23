@@ -6,8 +6,8 @@ import torch
 import math
 from torch.nn.modules.linear import init
 
-from helpers.gnn_type import GNNType
-from helpers.gnn_type import get_fan_in
+from ts_gnn.helpers.gnn_type import GNNType
+from ts_gnn.helpers.gnn_type import get_fan_in
 
 
 class EquivLayer(Module):

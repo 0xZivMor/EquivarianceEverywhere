@@ -10,7 +10,7 @@ import os
 from typing import Tuple
 from sklearn.model_selection import KFold
 
-from helpers.constants import ROOT_DIR
+from ts_gnn.helpers.constants import ROOT_DIR
 
 
 def solve_ls_with_bias_cv(x: Tensor, y: Tensor, lambdas: List[float] = None, k_folds: int = 10) -> Tuple[Tensor, Tensor]:
@@ -95,7 +95,7 @@ class LeastSquaresTransform(BaseTransform):
 
         return xy_conversions
 
-    def __call__(self, data):
+    def forward(self, data):
         xy_conversions = self._load_cache()
         xy_keys = list(xy_conversions.keys())
 

@@ -15,10 +15,10 @@ import numpy as np
 import torch.nn.functional as F
 from ogb.nodeproppred import PygNodePropPredDataset
 
-from helpers.constants import ROOT_DIR
-from transforms.remove_self_loops import RemoveSelfLoops
-from transforms.pca import PCATransform
-from transforms.normalize import normalize, NormalizeTransform
+from ts_gnn.helpers.constants import ROOT_DIR
+from ts_gnn.transforms.remove_self_loops import RemoveSelfLoops
+from ts_gnn.transforms.pca import PCATransform
+from ts_gnn.transforms.normalize import normalize, NormalizeTransform
 
 
 def download_url(url: str, folder: str, log: bool = True, filename=None):

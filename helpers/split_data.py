@@ -7,7 +7,7 @@ from torch_geometric.data import Data
 import torch
 import numpy as np
 
-from transforms.least_squares import LeastSquaresTransform
+from ts_gnn.transforms.least_squares import LeastSquaresTransform
 
 
 # GraphAny splits: https://github.com/DeepGraphLearning/GraphAny/blob/main/graphany/data.py#L59

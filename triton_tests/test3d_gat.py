@@ -5,9 +5,9 @@ from torch_geometric.utils import softmax as sparse_softmax
 from torch_scatter import scatter
 from torch_geometric.utils import erdos_renyi_graph
 
-from models.triton_nn.gat import TritonGAT
+from ts_gnn.models.triton_nn.gat import TritonGAT
 from triton_tests.gat import GATConv
-from helpers.utils import coo_to_csr, set_seed
+from ts_gnn.helpers.utils import coo_to_csr, set_seed
 DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 set_seed(42)
 

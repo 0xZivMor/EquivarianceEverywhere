@@ -1,4 +1,4 @@
-from helpers.arguments import parse_arguments
+from ts_gnn.helpers.arguments import parse_arguments
 from experiment import Experiment
 
 if __name__ == '__main__':

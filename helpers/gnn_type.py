@@ -12,8 +12,8 @@ from torch_geometric.typing import (
 from torch.nn.modules.linear import init
 
 from triton_tests.gat import GATConv
-from models.triton_nn.mean_gnn import TritonMeanGNN
-from models.triton_nn.gat import TritonGAT
+from ts_gnn.models.triton_nn.mean_gnn import TritonMeanGNN
+from ts_gnn.models.triton_nn.gat import TritonGAT
 
 
 class GraphConvWrap(GraphConv):

@@ -2,7 +2,7 @@ from enum import Enum, auto
 from typing import List
 import math
 
-from helpers.datasets import DataSet
+from ts_gnn.helpers.datasets import DataSet
 
 TRAIN_MULTISETS = [
         [],

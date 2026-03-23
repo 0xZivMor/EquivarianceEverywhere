@@ -12,13 +12,13 @@ import os
 from torch import Tensor
 from enum import Enum
 
-from helpers.constants import ROOT_DIR, SEEDS, TASK_LOSS
-from helpers.utils import set_seed, coo_to_csr, str_print, accuracy
-from models.gfm import GFMArgs, GFM
-from helpers.datasets import DataSet
-from helpers.constants import API_TOKEN
-from helpers.metrics import LossAndMetric
-from helpers.split_data import split_data_per_fold
+from ts_gnn.helpers.constants import ROOT_DIR, SEEDS, TASK_LOSS
+from ts_gnn.helpers.utils import set_seed, coo_to_csr, str_print, accuracy
+from ts_gnn.models.gfm import GFMArgs, GFM
+from ts_gnn.helpers.datasets import DataSet
+from ts_gnn.helpers.constants import API_TOKEN
+from ts_gnn.helpers.metrics import LossAndMetric
+from ts_gnn.helpers.split_data import split_data_per_fold
 
 
 def create_model_dict_path(args: Namespace) -> str:

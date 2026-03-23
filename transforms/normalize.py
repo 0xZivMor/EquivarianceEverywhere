@@ -18,6 +18,6 @@ class NormalizeTransform(BaseTransform):
     def __init__(self):
         super().__init__()
 
-    def __call__(self, data: Data) -> Data:
+    def forward(self, data: Data) -> Data:
         data.x = normalize(x=data.x)
         return data

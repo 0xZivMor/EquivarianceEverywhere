@@ -5,8 +5,8 @@ from torch_geometric.typing import Adj, OptTensor
 from torch.nn import Module, Dropout, ModuleList
 import torch.nn.functional as F
 from typing import NamedTuple, Tuple, Dict, Optional
-from helpers.gnn_type import GNNType
-from models.equiv_layer import EquivLayer
+from ts_gnn.helpers.gnn_type import GNNType
+from ts_gnn.models.equiv_layer import EquivLayer
 import torch
 import copy
 

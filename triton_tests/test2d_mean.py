@@ -3,9 +3,9 @@ import torch.nn.functional as F
 import itertools
 from torch_geometric.utils import erdos_renyi_graph
 
-from models.triton_nn.mean_gnn import TritonMeanGNN
-from helpers.gnn_type import GraphConvWrap
-from helpers.utils import coo_to_csr, set_seed
+from ts_gnn.models.triton_nn.mean_gnn import TritonMeanGNN
+from ts_gnn.helpers.gnn_type import GraphConvWrap
+from ts_gnn.helpers.utils import coo_to_csr, set_seed
 DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 set_seed(42)
 

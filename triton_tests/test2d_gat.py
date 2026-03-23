@@ -6,8 +6,8 @@ from torch_scatter import scatter
 import itertools
 from torch_geometric.utils import erdos_renyi_graph
 
-from models.triton_nn.gat import TritonGAT
-from helpers.utils import coo_to_csr, set_seed
+from ts_gnn.models.triton_nn.gat import TritonGAT
+from ts_gnn.helpers.utils import coo_to_csr, set_seed
 DEVICE = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
 set_seed(42)
 

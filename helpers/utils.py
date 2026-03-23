@@ -7,8 +7,8 @@ from torch_geometric.utils import index_sort
 from typing import Optional
 from torch import Tensor
 
-from helpers.metrics import LossAndMetric
-from helpers.constants import DECIMAL
+from ts_gnn.helpers.metrics import LossAndMetric
+from ts_gnn.helpers.constants import DECIMAL
 
 
 def set_seed(seed):

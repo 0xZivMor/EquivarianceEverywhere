@@ -1,7 +1,7 @@
 from argparse import ArgumentParser
 
-from helpers.gnn_type import GNNType
-from helpers.train_test_setup import TrainTestSetup
+from ts_gnn.helpers.gnn_type import GNNType
+from ts_gnn.helpers.train_test_setup import TrainTestSetup
 
 
 def parse_arguments():
